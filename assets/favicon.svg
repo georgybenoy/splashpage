@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mozilla Favicon">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#000000"/>
+  <rect x="8" y="8" width="48" height="48" rx="10" fill="#FF292B"/>
+  <path d="M18 44V20h7l7 11 7-11h7v24h-6.5V30.5L32 42l-7.5-11.5V44H18z" fill="#FFFFFF"/>
+</svg>
